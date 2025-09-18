@@ -7,7 +7,8 @@ Alrighty. I got raddbg working. Thanks again to @BazzaGibbs  and @Karl Zylinski 
 3.) Add radddbg to my environment variables so I can call it with a CMD prompt.
 4.) Open a CMD prompt.
 5.) Paste in this: --> raddbg "C:\Users\mikec\Visual Studio Code\build\debug.exe"
-6.) radddbg opens. Press 'Ctrl + O' to open a SOURCE FILE.
-7.) Find the source file you want and double-click it.
-8.) Once that file is open, click any line and you can press F9 to place/remove breakpoints and F5 to run (just like VSCode).
-9.) Happy Debugging! 🙂
+6. Press Enter.
+7.) radddbg opens. Press 'Ctrl + O' to open a SOURCE FILE.
+8.) Find the source file you want and double-click it.
+9.) Once that file is open, click any line and you can press F9 to place/remove breakpoints and F5 to run (just like VSCode).
+10.) Happy Debugging! 🙂
