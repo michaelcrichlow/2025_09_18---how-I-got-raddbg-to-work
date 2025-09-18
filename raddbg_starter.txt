@@ -12,3 +12,13 @@ Alrighty. I got raddbg working. Thanks again to @BazzaGibbs  and @Karl Zylinski 
 8.) Find the source file you want and double-click it.
 9.) Once that file is open, click any line and you can press F9 to place/remove breakpoints and F5 to run (just like VSCode).
 10.) Happy Debugging! 🙂
+
+
+
+
+
+---------------------------------------------------
+how to use raddbg
+how to start raddbg
+how to set up raddbg
+how to open raddbg
