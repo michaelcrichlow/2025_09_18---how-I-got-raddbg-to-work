@@ -1,0 +1,13 @@
+How To Start/Use Rad Debugger | raddbg | 2025_09_18
+
+Alrighty. I got raddbg working. Thanks again to @BazzaGibbs  and @Karl Zylinski for their help. Here's what I did.
+
+1.) Ignore all of the program interface (it doesn't help). 
+2.) Read the included 'raddbg_readme' markdown file.
+3.) Add radddbg to my environment variables so I can call it with a CMD prompt.
+4.) Open a CMD prompt.
+5.) Paste in this: --> raddbg "C:\Users\mikec\Visual Studio Code\build\debug.exe"
+6.) radddbg opens. Press 'Ctrl + O' to open a SOURCE FILE.
+7.) Find the source file you want and double-click it.
+8.) Once that file is open, click any line and you can press F9 to place/remove breakpoints and F5 to run (just like VSCode).
+9.) Happy Debugging! 🙂
